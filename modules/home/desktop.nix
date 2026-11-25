@@ -14,20 +14,21 @@ in
   config = lib.mkIf cfg.enable {
     home.packages = with pkgs; [
       bluetui
+      faugus-launcher
       gamescope
       gthumb
       heroic
-      faugus-launcher
-      wowup-cf
       mpv-unwrapped
       obsidian
       papers
       qbittorrent
+      signal-desktop
       slack
       telegram-desktop
-      signal-desktop
       tor-browser
+      tutanota-desktop
       vesktop
+      wowup-cf
     ];
   };
 }
