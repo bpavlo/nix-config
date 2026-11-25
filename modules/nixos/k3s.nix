@@ -28,6 +28,7 @@ in
       k9s
       kubectx
       minikube
+      talosctl
     ];
 
     networking.firewall.trustedInterfaces = [ "cni0" ];
