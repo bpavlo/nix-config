@@ -48,6 +48,8 @@
   services.udev.extraRules = ''
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", \
       MODE="0660", GROUP="users", TAG+="uaccess", TAG+="udev-acl"
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="35d8", ATTRS{idProduct}=="0123", \
+      MODE="0660", GROUP="users", TAG+="uaccess", TAG+="udev-acl"
   '';
 
   environment.systemPackages = with pkgs; [
