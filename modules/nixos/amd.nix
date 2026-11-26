@@ -23,14 +23,6 @@ in
 
     services.lact = {
       enable = true;
-      settings = {
-        version = 7;
-        daemon = {
-          log_level = "info";
-          admin_group = "wheel";
-        };
-        apply_settings_timer = 5;
-      };
     };
   };
 }
