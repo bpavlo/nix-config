@@ -8,6 +8,7 @@
     ./browser-policies.nix
     ./desktop.nix
     ./gaming.nix
+    ./intel.nix
     ./k3s.nix
     ./niri.nix
     ./nvidia.nix

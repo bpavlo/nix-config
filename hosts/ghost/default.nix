@@ -16,6 +16,7 @@
     browser-policies.enable = true;
     desktop.enable = true;
     gaming.enable = true;
+    intel.enable = true;
     k3s.enable = true;
     niri.enable = true;
     nvidia.enable = true;
