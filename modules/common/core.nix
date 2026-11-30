@@ -2,7 +2,7 @@
 
 {
   programs.fish.enable = true;
-  
+
   programs.nh.enable = true;
 
   environment.systemPackages = with pkgs; [
