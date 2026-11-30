@@ -29,20 +29,6 @@ let
       fi
     '';
 
-  externalOutput = {
-    mode = {
-      width = 2560;
-      height = 1440;
-      refresh = 143.973;
-    };
-    scale = 1.0;
-    variable-refresh-rate = "on-demand";
-    position = {
-      x = 1440;
-      y = 0;
-    };
-  };
-
 in
 {
   # Append noctalia's generated colors (theme.templates "niri") after the settings so they
@@ -94,20 +80,14 @@ in
     prefer-no-csd = true;
 
     outputs = {
-      "DP-2" = externalOutput;
-      "DP-4" = externalOutput;
-      "eDP-1" = {
-        mode = {
-          width = 2880;
-          height = 1920;
-          refresh = 119.97;
-        };
-        scale = 2.0;
+      "HDMI-A-3" = {
+        scale = 1.6;
         variable-refresh-rate = "on-demand";
         position = {
-          x = 0;
-          y = 255;
+          x = 440;
+          y = 0;
         };
+        transform.rotation = 270;
       };
     };
 
@@ -181,15 +161,6 @@ in
       "Super+WheelScrollLeft".action."focus-column-left" = [ ];
       "Super+WheelScrollRight".action."focus-column-right" = [ ];
 
-      #      "Super+Shift+X".action.spawn = [
-      #        "systemctl"
-      #        "suspend"
-      #      ];
-      #      "Super+Ctrl+X".action.spawn = [
-      #        "systemctl"
-      #        "hibernate"
-      #      ];
-
       "Super+S" = mkActionBind "screenshot";
       "Super+Shift+S" = mkActionBind "screenshot-screen";
       "Print" = mkActionBind "screenshot";
@@ -217,24 +188,22 @@ in
       "Super+K" = mkActionBind "focus-window-up";
 
       "Super+Shift+H" = mkActionBind "move-column-left";
-      "Super+Shift+L" = mkActionBind "move-column-right";
       "Super+Shift+J" = mkActionBind "move-window-down";
       "Super+Shift+K" = mkActionBind "move-window-up";
+      "Super+Shift+L" = mkActionBind "move-column-right";
 
       "Super+Home" = mkActionBind "focus-column-first";
       "Super+End" = mkActionBind "focus-column-last";
 
-      # Monitor focus on Super+Shift+Arrow
-      "Super+Shift+Left" = mkActionBind "focus-monitor-left";
-      "Super+Shift+Right" = mkActionBind "focus-monitor-right";
-      "Super+Shift+Down" = mkActionBind "focus-monitor-down";
-      "Super+Shift+Up" = mkActionBind "focus-monitor-up";
+      "Super+Ctrl+H" = mkActionBind "focus-monitor-left";
+      "Super+Ctrl+J" = mkActionBind "focus-monitor-down";
+      "Super+Ctrl+K" = mkActionBind "focus-monitor-up";
+      "Super+Ctrl+L" = mkActionBind "focus-monitor-right";
 
-      # Move column to monitor on Super+Ctrl+Arrow
-      "Super+Ctrl+Left" = mkActionBind "move-column-to-monitor-left";
-      "Super+Ctrl+Right" = mkActionBind "move-column-to-monitor-right";
-      "Super+Ctrl+Down" = mkActionBind "move-column-to-monitor-down";
-      "Super+Ctrl+Up" = mkActionBind "move-column-to-monitor-up";
+      "Super+Shift+Left" = mkActionBind "move-column-to-monitor-left";
+      "Super+Shift+Right" = mkActionBind "move-column-to-monitor-right";
+      "Super+Shift+Down" = mkActionBind "move-column-to-monitor-down";
+      "Super+Shift+Up" = mkActionBind "move-column-to-monitor-up";
 
       "Super+Page_Down" = mkActionBind "focus-workspace-down";
       "Super+Page_Up" = mkActionBind "focus-workspace-up";
