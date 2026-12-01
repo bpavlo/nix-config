@@ -200,10 +200,10 @@ in
       "Super+Ctrl+K" = mkActionBind "focus-monitor-up";
       "Super+Ctrl+L" = mkActionBind "focus-monitor-right";
 
-      "Super+Shift+Left" = mkActionBind "move-column-to-monitor-left";
-      "Super+Shift+Right" = mkActionBind "move-column-to-monitor-right";
-      "Super+Shift+Down" = mkActionBind "move-column-to-monitor-down";
-      "Super+Shift+Up" = mkActionBind "move-column-to-monitor-up";
+      "Super+Ctrl+Alt+H" = mkActionBind "move-column-to-monitor-left";
+      "Super+Ctrl+Alt+J" = mkActionBind "move-column-to-monitor-down";
+      "Super+Ctrl+Alt+K" = mkActionBind "move-column-to-monitor-up";
+      "Super+Ctrl+Alt+L" = mkActionBind "move-column-to-monitor-right";
 
       "Super+Page_Down" = mkActionBind "focus-workspace-down";
       "Super+Page_Up" = mkActionBind "focus-workspace-up";
