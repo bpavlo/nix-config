@@ -18,6 +18,7 @@ in
       gamescope
       gthumb
       heroic
+      localsend
       mpv-unwrapped
       obsidian
       papers
