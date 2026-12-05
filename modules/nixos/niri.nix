@@ -76,8 +76,10 @@ in
     };
 
     security.polkit.enable = true;
-    services.gnome.gnome-keyring.enable = true;
-    security.pam.services.greetd.enableGnomeKeyring = true;
+    # keyring is forcefully disabled because niri pulls it as default
+    services.gnome.gnome-keyring.enable = lib.mkForce false;
+    services.oo7.enable = true;
+    security.pam.services.greetd.oo7.enable = true;
     programs.seahorse.enable = true;
 
     programs.ssh.enableAskPassword = true;
