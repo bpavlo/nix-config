@@ -2,30 +2,11 @@
   config,
   lib,
   pkgs,
+  vars,
   ...
 }:
 let
   cfg = config.modules.nixos.niri;
-  monochrome = import ../../lib/palettes/monochrome.nix;
-
-  toGreeterPalette = variant: {
-    primary = variant.mPrimary;
-    on_primary = variant.mOnPrimary;
-    secondary = variant.mSecondary;
-    on_secondary = variant.mOnSecondary;
-    tertiary = variant.mTertiary;
-    on_tertiary = variant.mOnTertiary;
-    error = variant.mError;
-    on_error = variant.mOnError;
-    surface = variant.mSurface;
-    on_surface = variant.mOnSurface;
-    surface_variant = variant.mSurfaceVariant;
-    on_surface_variant = variant.mOnSurfaceVariant;
-    outline = variant.mOutline;
-    shadow = variant.mShadow;
-    hover = variant.mHover;
-    on_hover = variant.mOnHover;
-  };
 in
 {
   options.modules.nixos.niri.enable =
@@ -42,6 +23,7 @@ in
 
     services.displayManager.noctalia-greeter = {
       enable = true;
+      passwordless-sync-users = [ vars.username ];
       settings = {
         session.default = "Niri";
         keyboard = {
@@ -56,7 +38,6 @@ in
           scheme = "Synced";
           hide_logo = true;
           theme_mode = "dark";
-          palette = toGreeterPalette monochrome.dark;
         };
       };
     };
