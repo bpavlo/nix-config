@@ -27,11 +27,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    llm-agents = {
-      url = "github:numtide/llm-agents.nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     niri = {
       url = "github:sodiboo/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -56,10 +51,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    agent-skills = {
-      url = "github:bpavlo/agent-skills";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -72,12 +63,10 @@
       treefmt-nix,
       disko,
       lanzaboote,
-      llm-agents,
       niri,
       noctalia,
       noctalia-greeter,
       zen-browser,
-      agent-skills,
       ...
     }:
     let
