@@ -2,7 +2,6 @@
 
 {
   imports = [
-    ./amd.nix
     ./benchmark.nix
     ./bluetooth.nix
     ./browser-policies.nix

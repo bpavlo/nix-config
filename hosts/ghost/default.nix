@@ -10,7 +10,6 @@
   ];
 
   modules.nixos = {
-    amd.enable = true;
     benchmark.enable = true;
     bluetooth.enable = true;
     browser-policies.enable = true;
