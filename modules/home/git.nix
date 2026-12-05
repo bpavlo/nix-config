@@ -1,13 +1,13 @@
 {
   config,
+  lib,
   osConfig,
   vars,
   ...
 }:
+
 let
   host = osConfig.networking.hostName;
-  signingKeyPath = "${config.home.homeDirectory}/.ssh/id_ed25519_${host}.pub";
-  signingPubkey = vars.hosts.${host}.signingPubkey;
 in
 {
   programs.git = {
@@ -18,13 +18,14 @@ in
       gpg.ssh.allowedSignersFile = "${config.xdg.configHome}/git/allowed_signers";
     };
     signing = {
-      key = signingKeyPath;
+      key = "key::${vars.hosts.${host}.signingPubkey}";
       signByDefault = true;
       format = "ssh";
     };
   };
 
-  xdg.configFile."git/allowed_signers".text = ''
-    ${vars.email} ${signingPubkey}
-  '';
+  # Every host's key, so commits made on any machine verify on all of them.
+  xdg.configFile."git/allowed_signers".text = lib.concatMapStrings (
+    h: "${vars.email} ${h.signingPubkey}\n"
+  ) (lib.attrValues vars.hosts);
 }
