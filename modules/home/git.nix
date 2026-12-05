@@ -28,4 +28,20 @@ in
   xdg.configFile."git/allowed_signers".text = lib.concatMapStrings (
     h: "${vars.email} ${h.signingPubkey}\n"
   ) (lib.attrValues vars.hosts);
+
+  programs.jujutsu = {
+    enable = true;
+    settings = {
+      user = {
+        name = vars.fullName;
+        email = vars.email;
+      };
+      signing = {
+        behavior = "own";
+        backend = "ssh";
+        key = vars.hosts.${host}.signingPubkey;
+        backends.ssh.allowed-signers = "${config.xdg.configHome}/git/allowed_signers";
+      };
+    };
+  };
 }
