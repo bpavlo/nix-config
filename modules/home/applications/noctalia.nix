@@ -3,15 +3,6 @@
   ...
 }:
 
-let
-  # Lock screen login box centered on an output; cx/cy are the box center in logical pixels.
-  centeredLoginBox = output: width: height: {
-    type = "login_box";
-    inherit output;
-    cx = width / 2.0;
-    cy = height / 2.0;
-  };
-in
 {
   imports = [
     inputs.noctalia.homeModules.default
@@ -38,11 +29,6 @@ in
       plugins.enabled = [ "noctalia/screen_recorder" ];
 
       lockscreen.transition = [ ];
-
-      lockscreen_widgets.widget = {
-        "lockscreen-login-box@eDP-1" = centeredLoginBox "eDP-1" 1440 960;
-        "lockscreen-login-box@LG" = centeredLoginBox "107NTRL50718" 2560 1440;
-      };
 
       idle.behavior = {
         lock = {

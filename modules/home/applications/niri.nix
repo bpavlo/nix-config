@@ -39,6 +39,10 @@ in
       { optional = true; }
       "noctalia.kdl"
     ])
+    (inputs.niri.lib.kdl.leaf "include" [
+      { optional = true; }
+      "outputs.kdl"
+    ])
   ];
 
   programs.niri.settings = {
@@ -78,18 +82,6 @@ in
     };
 
     prefer-no-csd = true;
-
-    outputs = {
-      "HDMI-A-3" = {
-        scale = 1.6;
-        variable-refresh-rate = "on-demand";
-        position = {
-          x = 440;
-          y = 0;
-        };
-        transform.rotation = 270;
-      };
-    };
 
     animations.enable = false;
 
