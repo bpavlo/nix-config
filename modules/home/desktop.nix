@@ -14,6 +14,8 @@ in
   config = lib.mkIf cfg.enable {
     home.packages = with pkgs; [
       bluetui
+      bitwarden-desktop
+      bitwarden-cli
       faugus-launcher
       gamescope
       gthumb

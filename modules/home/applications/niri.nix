@@ -133,6 +133,11 @@ in
           "daemon"
         ];
       }
+      {
+        argv = [
+          "bitwarden"
+        ];
+      }
     ];
 
     binds = {
