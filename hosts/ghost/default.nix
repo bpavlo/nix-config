@@ -21,7 +21,7 @@
     niri.enable = true;
     nvidia.enable = true;
     obs.enable = true;
-    secureboot.enable = false;
+    secureboot.enable = true;
     vial.enable = true;
   };
 
