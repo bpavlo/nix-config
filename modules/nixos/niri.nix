@@ -110,13 +110,7 @@ in
       grim
       slurp
       satty
-
-      nautilus
-      file-roller
-      gnome-text-editor
-
       pwvucontrol
-      pavucontrol
     ];
 
     programs.dconf.enable = true;
