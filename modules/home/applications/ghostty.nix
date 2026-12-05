@@ -1,6 +1,9 @@
 {
   ...
 }:
+let
+  colors = import ../../../lib/palettes/oksolar.nix;
+in
 
 {
   programs.ghostty = {
@@ -9,7 +12,7 @@
     settings = {
       font-family = "FiraCode Nerd Font";
       font-size = 14;
-      theme = "Black Metal (Mayhem)";
+      theme = "OKSolar Dark";
       window-padding-x = 10;
       window-padding-y = 10;
       gtk-single-instance = true;
@@ -41,6 +44,32 @@
         "super+alt+0=equalize_splits"
       ];
       window-decoration = "none";
+    };
+    themes."OKSolar Dark" = {
+      palette = [
+        "0=${colors.base02}" # black
+        "1=${colors.red}"
+        "2=${colors.green}"
+        "3=${colors.yellow}"
+        "4=${colors.blue}"
+        "5=${colors.magenta}"
+        "6=${colors.cyan}"
+        "7=${colors.base2}" # white
+        "8=${colors.base03}" # bright black
+        "9=${colors.orange}" # bright red
+        "10=${colors.base01}" # bright green
+        "11=${colors.base00}" # bright yellow
+        "12=${colors.base0}" # bright blue
+        "13=${colors.violet}" # bright magenta
+        "14=${colors.base1}" # bright cyan
+        "15=${colors.base3}" # bright white
+      ];
+      background = colors.base03;
+      foreground = colors.base0;
+      cursor-color = colors.base1;
+      cursor-text = colors.base03;
+      selection-background = colors.base02;
+      selection-foreground = colors.base1;
     };
   };
 }

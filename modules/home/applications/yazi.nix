@@ -65,7 +65,7 @@
         ];
         view-pdf = [
           {
-            run = ''papers "$@"'';
+            run = ''xdg-open "$1"'';
             orphan = true;
             for = "linux";
           }
