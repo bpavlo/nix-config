@@ -93,6 +93,7 @@ in
           "org.freedesktop.impl.portal.ScreenCast" = [ "gnome" ];
           "org.freedesktop.impl.portal.Screenshot" = [ "gtk" ];
           "org.freedesktop.impl.portal.FileChooser" = [ "gnome" ];
+          "org.freedesktop.impl.portal.Secret" = lib.mkForce [ "oo7-portal" ];
         };
       };
     };
