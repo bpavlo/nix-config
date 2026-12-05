@@ -19,7 +19,6 @@
     intel.enable = true;
     k3s.enable = true;
     niri.enable = true;
-    nvidia.enable = true;
     obs.enable = true;
     secureboot.enable = true;
     vial.enable = true;

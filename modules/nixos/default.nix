@@ -11,7 +11,6 @@
     ./intel.nix
     ./k3s.nix
     ./niri.nix
-    ./nvidia.nix
     ./obs.nix
     ./secureboot.nix
     ./syncthing.nix
