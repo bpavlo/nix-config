@@ -8,9 +8,6 @@ let
   cfg = config.modules.nixos.niri;
   monochrome = import ../../lib/palettes/monochrome.nix;
 
-  # Convert a noctalia palette variant (mPrimary, mOnSurfaceVariant, ..., terminal) to the
-  # greeter's [appearance.palette] keys (primary, on_surface_variant, ...). The greeter
-  # needs all 16 color roles for the palette to be complete; terminal colors don't apply.
   toGreeterPalette = variant: {
     primary = variant.mPrimary;
     on_primary = variant.mOnPrimary;
@@ -59,7 +56,6 @@ in
           scheme = "Synced";
           hide_logo = true;
           theme_mode = "dark";
-          # A complete palette here wins over anything Sync writes to sync.toml.
           palette = toGreeterPalette monochrome.dark;
         };
       };
@@ -88,7 +84,6 @@ in
     services.gvfs.enable = true;
 
     services.tumbler.enable = true;
-    services.gnome.sushi.enable = true;
 
     environment.sessionVariables = {
       NIXOS_XDG_OPEN_USE_PORTAL = "1";

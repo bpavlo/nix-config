@@ -21,16 +21,13 @@ in
       gthumb
       heroic
       localsend
-      mpv-unwrapped
       obsidian
-      papers
       qbittorrent
       signal-desktop
       slack
       telegram-desktop
       tor-browser
       tutanota-desktop
-      vesktop
       wowup-cf
     ];
   };

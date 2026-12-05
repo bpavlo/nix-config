@@ -41,7 +41,6 @@ in
 
       lockscreen_widgets.widget = {
         "lockscreen-login-box@eDP-1" = centeredLoginBox "eDP-1" 1440 960;
-        # Serial of the LG UltraGear, so the box follows it across DP-* connectors.
         "lockscreen-login-box@LG" = centeredLoginBox "107NTRL50718" 2560 1440;
       };
 

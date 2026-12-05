@@ -5,9 +5,7 @@
     fish = {
       enable = true;
 
-      shellAliases = {
-        "v" = "nvim";
-      };
+      shellAliases = { };
 
       interactiveShellInit = ''
         set -g fish_greeting

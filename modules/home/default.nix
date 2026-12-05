@@ -35,6 +35,12 @@
     zen-browser = {
       enable = true;
     };
+    vesktop = {
+      enable = true;
+    };
+    mpv = {
+      enable = true;
+    };
   };
 
   services = {
