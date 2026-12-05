@@ -57,6 +57,6 @@
     wlr-randr
     system-config-printer
     wireguard-tools
-    nvtopPackages.intel
+    nvtop
   ];
 }

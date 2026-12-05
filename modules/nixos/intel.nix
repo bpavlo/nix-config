@@ -12,7 +12,7 @@ in
   options.modules.nixos.intel.enable = lib.mkEnableOption "Intel GPU";
   config = lib.mkIf cfg.enable {
     environment.systemPackages = with pkgs; [
-      nvtopPackages.full
+      nvtop
       intel-gpu-tools
     ];
     services.xserver.videoDrivers = [ "modesetting" ];
