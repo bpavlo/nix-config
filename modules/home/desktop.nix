@@ -16,7 +16,6 @@ in
       bluetui
       bitwarden-desktop
       bitwarden-cli
-      faugus-launcher
       gamescope
       gthumb
       heroic
@@ -28,7 +27,6 @@ in
       telegram-desktop
       tor-browser
       tutanota-desktop
-      wowup-cf
     ];
   };
 }
