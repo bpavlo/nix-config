@@ -55,7 +55,7 @@ in
         "5=${colors.magenta}"
         "6=${colors.cyan}"
         "7=${colors.base2}" # white
-        "8=${colors.base03}" # bright black
+        "8=${colors.base01}" # bright black
         "9=${colors.orange}" # bright red
         "10=${colors.base01}" # bright green
         "11=${colors.base00}" # bright yellow

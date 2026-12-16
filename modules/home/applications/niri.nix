@@ -139,6 +139,7 @@ in
       "Super+Shift+E" = mkSpawnBind (spawnQs "session");
       "Super+Shift+P" = mkSpawnBind (spawnQs "control-center");
       "Super+Shift+Return" = mkSpawnBind "ghostty --class=ghostty-anywhere";
+      "Super+Shift+T" = mkSpawnBind "ghostty -e tmux new-session -A -s main";
 
       "Super+Ctrl+P" = mkSpawnBind "noctalia msg power-cycle";
       "Super+Ctrl+C" = mkSpawnBind "noctalia msg caffeine-toggle";

@@ -15,6 +15,11 @@ in
     home.packages = with pkgs; [
       # Keyboard
       vial
+      # Tmux
+      tmux
+
+      # GUI FM
+      nautilus
 
       # Languages
       python312
@@ -24,11 +29,20 @@ in
 
       # LSPs
       bash-language-server
+      docker-language-server
+      fish-lsp
       gopls
+      helm-ls
       lua-language-server
       nil
-      pyright
+      ruff
       tinymist
+      ty
+      yaml-language-server
+
+      # Formatters
+      nixfmt
+      shfmt
 
       # General dev tools
       gh
@@ -43,6 +57,7 @@ in
       tree-sitter
       postgresql_18
       trivy
+      tpi
 
       # IaC
       packer

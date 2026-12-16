@@ -6,7 +6,7 @@ in
 {
   programs.helix = {
     enable = true;
-    defaultEditor = true;
+    defaultEditor = false;
 
     settings.theme = "oksolar_dark";
 
