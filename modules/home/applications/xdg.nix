@@ -5,7 +5,7 @@ let
   fileManager = "org.gnome.Nautilus.desktop";
   imageViewer = "org.gnome.gThumb.desktop";
   videoPlayer = "mpv.desktop";
-  textEditor = "ghostty-helix.desktop";
+  textEditor = "ghostty-nvim.desktop";
   terminal = "com.mitchellh.ghostty.desktop";
 in
 {
@@ -90,11 +90,11 @@ in
     # Override Telegram's desktop entry to use the XDG portal file picker
     # instead of the GTK2 platform theme which gives the old-style Qt dialog.
     desktopEntries = {
-      "ghostty-helix" = {
-        name = "Helix (Ghostty)";
+      "ghostty-nvim" = {
+        name = "Neovim (Ghostty)";
         genericName = "Text Editor";
-        exec = "ghostty -e hx %F";
-        icon = "helix";
+        exec = "ghostty -e nvim %F";
+        icon = "nvim";
         terminal = false;
         type = "Application";
         categories = [
